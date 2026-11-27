@@ -11,6 +11,7 @@ langchain-google-genai
 langchain_tavily
 langchain-pinecone
 langchain-text-splitters
+langchain_huggingface
 pypdf
 pymupdf
 python-docx
